@@ -1,0 +1,6 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory `/Users/nithinrkashyap/Desktop/coding ningas c++ 3.32.42 PM'
+make: Leaving directory `/Users/nithinrkashyap/Desktop/coding ningas c++ 3.32.42 PM'
+ 
+make: *** No targets specified and no makefile found.  Stop.
+
